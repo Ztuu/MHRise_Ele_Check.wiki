@@ -1,3 +1,6 @@
+### 10/03/2021
+Added Aknosom, Nargacuga and Zinogre
+
 ### 26/02/2021
 Updated icons to nicer versions with gradients
 
