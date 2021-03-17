@@ -1,6 +1,9 @@
 Expo allows OTA(over the air) updates to be made to the app without having to rebuild the apk, meaning the app can be updated without users having to download an update from the store. This document stores a list of the changes made using these OTA updates through expo publishing.
 
-###16/03/2021
+### 17/03/2021
+Removed test entries mistakenly left in live version
+
+### 16/03/2021
 Added most and least resisted status ailments for all monsters
 
 ### 10/03/2021
