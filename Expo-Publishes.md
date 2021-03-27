@@ -1,5 +1,9 @@
 Expo allows OTA(over the air) updates to be made to the app without having to rebuild the apk, meaning the app can be updated without users having to download an update from the store. This document stores a list of the changes made using these OTA updates through expo publishing.
 
+### 27/03/2021
+Added data for: Aknosom, Barroth, Great Baggi, Great Izuchi, Kulu-Ya-Ku, Royal Ludroth and Tetranadon
+Updated data to match game for: Arzuros, Great Wroggi, Lagombi
+
 ### 17/03/2021
 Removed test entries mistakenly left in live version
 
