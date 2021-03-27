@@ -2,6 +2,7 @@ Expo allows OTA(over the air) updates to be made to the app without having to re
 
 ### 27/03/2021
 Added data for: Aknosom, Barroth, Great Baggi, Great Izuchi, Kulu-Ya-Ku, Royal Ludroth and Tetranadon
+
 Updated data to match game for: Arzuros, Great Wroggi, Lagombi
 
 ### 17/03/2021
