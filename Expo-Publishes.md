@@ -1,5 +1,10 @@
 Expo allows OTA(over the air) updates to be made to the app without having to rebuild the apk, meaning the app can be updated without users having to download an update from the store. This document stores a list of the changes made using these OTA updates through expo publishing.
 ### 27/03/2021
+Added data for Magnamalo
+
+Updated data for: Basarios, Khezu, Rathian, Tobi Kadachi and Volvidon
+
+### 27/03/2021
 Added data for Bishaten & Somnacanth
 
 ### 27/03/2021
