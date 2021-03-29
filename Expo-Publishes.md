@@ -1,4 +1,10 @@
 Expo allows OTA(over the air) updates to be made to the app without having to rebuild the apk, meaning the app can be updated without users having to download an update from the store. This document stores a list of the changes made using these OTA updates through expo publishing.
+
+### 28/03/2021
+Added data for Almudorn and Goss Harag
+
+Updated data for: Mizutsune, Nargacuga, Pukei-Pukei, Rathalos and Zinogre
+
 ### 27/03/2021
 Added data for Magnamalo
 
