@@ -1,9 +1,12 @@
 Expo allows OTA(over the air) updates to be made to the app without having to rebuild the apk, meaning the app can be updated without users having to download an update from the store. This document stores a list of the changes made using these OTA updates through expo publishing.
 
+### 01/06/2021
+Added date for: Crimson Glow Valstrax, Narwa the Allmother and 3 apexes(Diablos, Rathalos, Zinogre)
+
 ### 30/03/2021
 Update data for: Anjanath, Barioth, Jyuratodus, Diablos and Tigrex. Removed mud covered entry for Jyuratodus.
 ### 28/03/2021
-Added data for Almudorn and Goss Harag
+Added data for Almudron and Goss Harag
 
 Updated data for: Mizutsune, Nargacuga, Pukei-Pukei, Rathalos and Zinogre
 
